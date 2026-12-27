@@ -96,7 +96,7 @@ I take on freelance projects: landing pages, web apps, dashboards and Flutter ap
 ## Philosophy
 
 <p align="center">
-  <i>Ship the rough version Real users will tell you what to fix faster than any plan will.</i>
+  <i>Ship the rough version Real users will tell you what to fix faster than any plan actually will.</i>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:19E6A0,100:0A0A0A&height=120&section=footer" alt="footer" />
