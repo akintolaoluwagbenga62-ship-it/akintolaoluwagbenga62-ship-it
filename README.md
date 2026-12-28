@@ -6,7 +6,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3200&pause=800&color=19E6A0&center=true&vCenter=true&width=700&lines=Building+products+solo%2C+from+idea+to+APK;Flutter+%2B+React+%2B+TypeScript;Interfaces+that+feel+expensive;Open+to+freelance+work" alt="typing" />
 </p>
-
+<p align="center">
+  <img src="https://github-readme-zodiac.vercel.app/api/card?username=akintolaoluwagbenga62-ship-it&birthdate=2009-08-01" alt="zodiac" />
+</p>
 <p align="center">
   <a href="https://github.com/akintolaoluwagbenga62-ship-it">
     <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -43,12 +45,7 @@ Most of my work is **Flutter apps** and **React + TypeScript frontends**, plus a
 
 ## Featured Projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **Lumen** | UTME/JAMB CBT practice app for Nigerian students — offline question bank, timed exams, analytics, live CBT rooms, video lectures, and an on-device tutor | Flutter · Firebase |
-| **Bondly** | Social app built for real connection — feed, explore, group chat, DMs, calls | Flutter |
-| **Vigil** | Security/safety concept work | Design · Frontend |
-
+***Can't disclose***
 ---
 
 ## Tech Stack
@@ -91,9 +88,7 @@ I take on freelance projects: landing pages, web apps, dashboards, and Flutter a
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-zodiac.vercel.app/api/card?username=akintolaoluwagbenga62-ship-it&birthdate=2009-08-01" alt="zodiac" />
-</p>
+
 
 ## Philosophy
 
