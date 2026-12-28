@@ -29,7 +29,6 @@ const sage = Developer(
   role: 'Frontend Developer & University Student',
   base: 'Ile-Ife, Osun State, Nigeria',
   stack: ['Flutter', 'React', 'TypeScript', 'Tailwind', 'Supabase', 'Firebase'],
-  building: 'Lumen — UTME CBT practice for Nigerian students',
   openToFreelance: true,
 );
 ```
@@ -91,6 +90,10 @@ I take on freelance projects: landing pages, web apps, dashboards, and Flutter a
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://github-readme-zodiac.vercel.app/api/card?username=akintolaoluwagbenga62-ship-it&birthdate=2009-08-01" alt="zodiac" />
+</p>
 
 ## Philosophy
 
