@@ -45,7 +45,7 @@ Most of my work is **Flutter apps** and **React + TypeScript frontends**, plus a
 
 ## Featured Projects
 
-***Can't disclose***
+Can't disclose
 ---
 
 ## Tech Stack
