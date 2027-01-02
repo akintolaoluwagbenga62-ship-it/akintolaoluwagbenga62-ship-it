@@ -1,10 +1,10 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:19E6A0&height=190&section=header" alt="header" />
 
 <h1 align="center">Akintola Oluwagbenga</h1>
-<h3 align="center">Sagedev · Frontend Developer · Ile-Ife, Nigeria Learning backend and How product security </h3>
+<h3 align="center">Sagedev · Fullstack Developer · Ile-Ife, </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3200&pause=800&color=19E6A0&center=true&vCenter=true&width=700&lines=Building+products+solo%2C+from+idea+to+APK;Flutter+%2B+React+%2B+TypeScript;Interfaces+that+feel+expensive;Open+to+freelance+work" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3200&pause=800&color=19E6A0&center=true&vCenter=true&width=700&lines=Building+products+solo%2C+from+idea+to+APK;Flutter+%2B+React+%2B+TypeScript;Interfaces+that+feel+expensive;Open+to+freelance+work; Learning how backend works " alt="typing" />
 </p>
 <p align="center">
   <img src="https://github-readme-zodiac.vercel.app/api/card?username=akintolaoluwagbenga62-ship-it&birthdate=2009-08-01" alt="zodiac" />
@@ -30,7 +30,7 @@ const sage = Developer(
   alias: 'sagedev',
   role: 'Frontend Developer & University Student',
   base: 'Ile-Ife, Osun State, Nigeria',
-  stack: ['Flutter', 'React', 'TypeScript', 'Tailwind', 'Supabase', 'Firebase'],
+  stack: ['Flutter', 'React', 'TypeScript', 'Tailwind', 'Supabase', 'Firebase' ,'Python' , 'Golang' ],
   openToFreelance: true,
 );
 ```
